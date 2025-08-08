@@ -1,0 +1,93 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background: hsl(87, 65%, 45%);
+    border-radius: 8px;
+    box-shadow: 0 0 10px hsla(200, 95%, 46%, 0.848);
+}
+
+h1, h2 {
+    color: hsl(107, 79%, 47%);
+}
+
+.buttons {
+    margin: 20px 0;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: hsl(350, 70%, 53%);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #2980b9;
+}
+
+.back-btn {
+    background: #e74c3c;
+}
+
+.back-btn:hover {
+    background: #c0392b;
+}
+
+.resultados {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.info {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e8f4fc;
+    border-radius: 5px;
+}
+
+.navigation-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.marca-item {
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #e8f4fc;
+    border-radius: 5px;
+    border-left: 4px solid #3498db;
+}
+
+.marca-descendente {
+    background-color: #fde8e8;
+    border-left: 4px solid #e74c3c;
+}
+
+.section-title {
+    margin-top: 20px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #3498db;
+    color: #2c3e50;
+}

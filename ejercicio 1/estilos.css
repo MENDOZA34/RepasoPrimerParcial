@@ -1,0 +1,85 @@
+/* ---------- Estilos generales ---------- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 2rem;
+  line-height: 1.4;
+  background: hsl(308, 89%, 45%);
+  color: #333;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+nav {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: 1rem auto;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 0.4rem;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  margin-top: 0.2rem;
+}
+
+#resultado {
+  max-width: 400px;
+  margin: 1rem auto;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ---------- Botones ---------- */
+.boton, .boton-secundario {
+  display: inline-block;
+  margin: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 0.3rem;
+  transition: background 0.2s;
+  font-weight: bold;
+}
+
+.boton {
+  background: #28a745;    /* verde claro */
+  color: #fff;
+}
+.boton:hover {
+  background: #218838;
+}
+
+.boton-secundario {
+  background: #ffc107;    /* amarillo suave */
+  color: #333;
+}
+.boton-secundario:hover {
+  background: #e0a800;
+}
+
+/* ---------- Cuadro centrado ---------- */
+.info-box {
+  max-width: 600px;
+  margin: 1.5rem auto;
+  padding: 1.2rem 1.5rem;
+  background: #f0f8ff;       /* azul muy suave */
+  border: 2px solid #007acc; /* borde azul */
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  color: #003a6b;
+}

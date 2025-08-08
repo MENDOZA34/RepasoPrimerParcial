@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 1 – While</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="info-box">
+    <h2>Variante <code>while</code></h2>
+    <p>
+      Ingresa litros consumidos y clave de gasolina. Luego, con un bucle
+      <code>while</code> acumulamos el precio litro a litro para mostrar el total.
+    </p>
+  </div>
+
+  <h1>Cálculo con <code>while</code></h1>
+  <form id="gasFormWhile">
+    <label>
+      Litros consumidos:
+      <input type="number" id="litros" min="0" required>
+    </label>
+    <label>
+      Clave de gasolina:
+      <select id="clave" required>
+        <option value="">-- Selecciona --</option>
+        <option value="A">A – Magna (Q7.00)</option>
+        <option value="B">B – Premium (Q7.50)</option>
+        <option value="C">C – Diesel (Q5.00)</option>
+      </select>
+    </label>
+    <button type="submit">Calcular</button>
+  </form>
+
+  <p id="resultado"></p>
+
+  <a class="boton-secundario" href="index.html">← Volver</a>
+
+  <script src="scriptCiclo.js"></script>
+</body>
+</html>
